@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regina Neal website</title>
+<meta name="claude:search" content="A website redesign for a confidence coach and colour reading practitioner. Visitors read about coaching areas and offers, tap two-tone colour bottles to get a short colour message, and book a discovery call. Clean white and blue with serif headlines, like a wellness coach landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B1324);--sand:light-dark(#EEF4FD,#13203A);--card:light-dark(#FFFFFF,#16233F);--ink:light-dark(#0F1E3D,#EEF4FD);--soft:light-dark(#42506B,#C3CEE3);--mute:light-dark(#5B6884,#A9B6CF);--line:light-dark(#DDE6F3,#24345A);--plum:light-dark(#1D4ED8,#7FB2FF);--plumbg:#1D4ED8;--gold:#9CC9FF;--dark:#0F1E3D}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.02em;margin:0;line-height:1.06}
+h2{font-size:clamp(32px,4.4vw,52px)}
+a{color:var(--plum)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;background:var(--plumbg);color:#fff;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#1E40AF}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid currentColor}
+.eye{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--plum);margin-bottom:14px}
+section{padding:96px 0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.ribbon{background:var(--plumbg);color:#fff;text-align:center;padding:10px 16px;font-size:14px}
+.ribbon a{color:#fff}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.logo{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.logo b{font-family:Fraunces,Georgia,serif;font-size:26px;font-weight:600}
+.logo span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.links{display:flex;gap:26px;align-items:center}
+.links a:not(.btn){color:var(--ink);text-decoration:none;font-weight:500}
+.links a:not(.btn):hover{color:var(--plum)}
+.menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+@media(max-width:860px){.menu{display:inline-grid;place-items:center}.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;align-items:stretch;padding:12px 24px 24px;gap:4px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a:not(.btn){padding:12px 0}}
+</style>
+<div class="ribbon">Life is a journey. Enjoy the trip. <a href="#book">Book a free discovery call →</a></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><b>Regina Neal</b><span>YOUniquely Best of You</span></a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#coaching">Coaching</a><a href="#colour">Colour Readings</a><a href="#shop">Shop</a><a href="#about">About</a>
+      <a class="btn" href="#book">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:56px 24px 96px}
+.hero .txt{flex:999 1 500px}
+.hero h1{font-size:clamp(44px,6.4vw,86px);line-height:1.02;margin-bottom:24px}
+.hero h1 em{color:var(--plum)}
+.hero p{font-size:20px;color:var(--soft);max-width:560px;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.art{flex:1 1 380px;position:relative}
+.arch{aspect-ratio:4/5;border-radius:240px 240px 24px 24px;background:var(--sand);display:flex;align-items:flex-end;justify-content:center;gap:16px;padding-bottom:56px;overflow:hidden}
+.arch .bt{animation:float 5s ease-in-out infinite}
+.arch .bt:nth-child(2){animation-delay:-1.6s}.arch .bt:nth-child(3){animation-delay:-3.2s}
+@keyframes float{50%{transform:translateY(-14px)}}
+.badge{position:absolute;left:-16px;bottom:28px;background:var(--card);border-radius:20px;padding:16px 20px;box-shadow:0 18px 40px rgba(15,30,61,.16);font-size:14px;line-height:1.35}
+.badge b{display:block;font-size:15px}
+.badge span{color:var(--mute)}
+.bt{display:flex;flex-direction:column;align-items:center;gap:4px}
+.bt i{display:block;width:20px;height:13px;border-radius:5px 5px 2px 2px;background:var(--ink)}
+.bt s{display:block;width:var(--w,58px);height:var(--h,170px);border-radius:16px 16px 28px 28px;background:linear-gradient(var(--a) 50%,var(--b) 50%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+</style>
+<main id="top">
+<div class="wrap hero">
+  <div class="txt">
+    <div class="eye">Confidence Coach · Ontario, Canada</div>
+    <h1>Celebrate your <em>YOU-niqueness</em>, every day.</h1>
+    <p>Feeling stuck, stretched or second-guessing yourself? Learn simple steps, strategies and shortcuts to a calmer, happier, more confident life, one to one or in a workshop, online or in person.</p>
+    <div class="ctas"><a class="btn" href="#book">Book a free discovery call</a><a class="btn ghost" href="#colour">Find your colour →</a></div>
+    <div class="tags"><span>1:1 coaching</span><span>Workshops</span><span>Colour readings</span><span>Books</span></div>
+  </div>
+  <div class="art">
+    <div class="arch" aria-hidden="true">
+      <div class="bt" style="--a:#C2457E;--b:#F2C46B"><i></i><s></s></div>
+      <div class="bt" style="--a:#5B4BB7;--b:#3C8DBC;--h:220px"><i></i><s></s></div>
+      <div class="bt" style="--a:#2BA39A;--b:#7DB85A"><i></i><s></s></div>
+    </div>
+    <div class="badge"><b>Colour Mirrors practitioner</b><span>Readings online &amp; in person</span></div>
+  </div>
+</div>
+
+<style>
+.dark{background:var(--sand);color:var(--ink)}
+.head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;margin-bottom:48px}
+.head p{color:var(--soft);max-width:440px;margin:0;font-size:18px}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:var(--line);border-radius:24px;border:1px solid var(--line);overflow:hidden}
+.area{background:var(--card);padding:34px 30px;cursor:default;transition:background .25s}
+.area:hover{background:var(--bg)}
+.dot{width:14px;height:14px;border-radius:50%;margin-bottom:22px;transition:transform .25s}
+.area:hover .dot{transform:scale(1.6)}
+.area h3{font-size:28px;margin-bottom:8px}
+.area p{margin:0;color:var(--soft)}
+</style>
+<section id="coaching" class="dark">
+  <div class="wrap">
+    <div class="head reveal"><h2 style="max-width:640px">Learn shortcuts to a calmer, happier life.</h2><p>Coaching that meets you where you are, with practical techniques you can use the same day, in six areas of life.</p></div>
+    <div class="areas reveal" id="areas"></div>
+  </div>
+</section>
+
+<style>
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:40px}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,box-shadow .25s}
+.offer:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(15,30,61,.12)}
+.offer.hl{background:var(--gold);border-color:var(--gold);color:#0F1E3D}
+.offer small{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.offer.hl small,.offer.hl p,.offer.hl li{color:#0F1E3D}
+.offer h3{font-size:30px}
+.offer p{margin:0;color:var(--soft)}
+.offer ul{margin:0;padding-left:20px;color:var(--soft);line-height:1.9}
+.offer .price{margin-top:auto;padding-top:8px;font-size:15px;color:var(--mute)}
+.offer.hl .btn{background:#0F1E3D}
+</style>
+<section>
+  <div class="wrap">
+    <div class="eye reveal">Ways to work together</div>
+    <h2 class="reveal" style="max-width:720px">Choose the path that fits your journey.</h2>
+    <div class="offers" id="offers"></div>
+  </div>
+</section>
+
+<style>
+.sand{background:var(--sand)}
+.quiz{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.quiz>div{flex:1 1 420px}
+.quiz p.lead{font-size:18px;color:var(--soft);margin:16px 0 28px}
+.bottles{display:flex;flex-wrap:wrap;gap:10px}
+.pick{background:transparent;border:2px solid transparent;border-radius:20px;padding:10px 8px;cursor:pointer;transition:transform .25s,background .25s,border-color .25s}
+.pick .bt s{--w:44px;--h:120px}
+.pick:hover{transform:translateY(-4px)}
+.pick[aria-pressed=true]{background:var(--card);border-color:var(--ink);transform:translateY(-8px)}
+.msg{background:var(--card);border-radius:28px;padding:40px;box-shadow:0 24px 60px rgba(15,30,61,.1)}
+.sw{height:10px;border-radius:5px;margin-bottom:26px;transition:background .4s}
+.msg h3{font-size:36px;margin:6px 0 12px}
+.msg p{font-size:19px;color:var(--soft);margin:0 0 26px;min-height:3.2em}
+.msg .fade{animation:fin .45s ease}
+@keyframes fin{from{opacity:0;transform:translateY(8px)}}
+.note{font-size:13px;color:var(--mute);margin-top:16px}
+</style>
+<section id="colour" class="sand">
+  <div class="wrap quiz">
+    <div class="reveal">
+      <div class="eye">Try it now · 10 seconds</div>
+      <h2>Which bottle are you drawn to right now?</h2>
+      <p class="lead">Don't think, just choose. Tap the bottle that catches your eye for a short message, then book a full reading to go deeper.</p>
+      <div class="bottles" id="bottles" role="group" aria-label="Colour bottles"></div>
+    </div>
+    <div class="msg reveal" aria-live="polite">
+      <div class="sw" id="sw"></div>
+      <div class="eye" style="color:var(--mute)">Your colour message</div>
+      <div id="out"><h3>Pick a bottle</h3><p>Your message will appear here.</p></div>
+      <a class="btn" href="#book">Book my full colour reading</a>
+      <div class="note">Sample messages, to be written by Regina.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px;margin-top:48px}
+.steps b{font-family:Fraunces,Georgia,serif;font-size:56px;color:var(--plum);font-weight:500;line-height:1}
+.steps h3{font-family:'DM Sans',sans-serif;font-size:22px;font-weight:600;letter-spacing:0;margin:14px 0 6px}
+.steps p{margin:0;color:var(--soft)}
+</style>
+<section>
+  <div class="wrap">
+    <h2 class="reveal" style="text-align:center">Your first steps</h2>
+    <div class="steps reveal">
+      <div><b>1</b><h3>Book a free call</h3><p>A relaxed conversation about where you are and where you'd like to be.</p></div>
+      <div><b>2</b><h3>Discover your path</h3><p>Together we choose coaching, a workshop or a colour reading that fits you.</p></div>
+      <div><b>3</b><h3>Build your toolkit</h3><p>Leave with simple techniques you can use every day to feel calmer and stronger.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plum{background:var(--bg);color:var(--ink)}
+.tq{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:24px;margin-top:40px;scrollbar-width:none}
+.tq figure{flex:0 0 min(100%,520px);scroll-snap-align:start;margin:0;background:var(--sand);border:1px solid var(--line);border-radius:24px;padding:34px}
+.tq blockquote{margin:0 0 20px;font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.45}
+.tq figcaption{color:var(--mute);font-size:15px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-size:20px}
+.arrows button:hover{background:var(--plumbg);border-color:var(--plumbg);color:#fff}
+</style>
+<section class="plum">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0"><h2>Kind words from clients</h2><div class="arrows"><button id="prev" aria-label="Previous testimonial">←</button><button id="next" aria-label="Next testimonial">→</button></div></div>
+    <div class="tq" id="tq" tabindex="0" aria-label="Testimonials">
+      <figure><blockquote>“Paste a client testimonial from the Testimonials page here.”</blockquote><figcaption>Client name, City</figcaption></figure>
+      <figure><blockquote>“Paste a client testimonial from the Testimonials page here.”</blockquote><figcaption>Client name, City</figcaption></figure>
+      <figure><blockquote>“Paste a client testimonial from the Testimonials page here.”</blockquote><figcaption>Client name, City</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.photo{flex:1 1 360px;aspect-ratio:1;border-radius:24px;background:var(--sand);display:grid;place-items:center;color:var(--mute);font-size:15px}
+.about>div:last-child{flex:1 1 440px}
+.about p{font-size:18px;color:var(--soft)}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div class="photo reveal">Photo of Regina</div>
+    <div class="reveal">
+      <div class="eye">Meet Regina</div>
+      <h2>Live life to the fullest.</h2>
+      <p>Regina Neal is a confidence coach, author and Colour Mirrors practitioner based in Ontario. She helps people build confidence and courage, refresh their image, strengthen relationships and finances, and find hope again.</p>
+      <p style="color:var(--mute)">Space for a few lines in Regina's own words: her story and why she coaches.</p>
+      <div class="ctas" style="margin-top:28px"><a class="btn ghost" href="#shop">Read Regina's books</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.shopg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:40px}
+.item{background:var(--sand);border-radius:22px;padding:28px;min-height:240px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:var(--ink);transition:transform .25s}
+.item:hover{transform:translateY(-6px)}
+.item .bt s{--w:24px;--h:70px}
+.item h3{font-size:23px;margin-top:auto}
+.item span{color:var(--mute)}
+.item.dk{background:var(--plumbg);color:#fff}.item.dk span{color:#fff}
+</style>
+<section id="shop" style="background:var(--card)">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0"><h2>The Colour Shop</h2><a href="#shop" style="font-weight:600">Visit the full store →</a></div>
+    <div class="shopg" id="shopg"></div>
+  </div>
+</section>
+
+<style>
+.cta{text-align:center}
+.cta h2{font-size:clamp(38px,5vw,64px)}
+.cta h2 em{color:var(--plum)}
+.cta p{font-size:19px;color:var(--soft);margin:18px 0 30px}
+form{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:640px;margin:0 auto}
+input{flex:1 1 260px;min-height:52px;padding:0 22px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px 'DM Sans',sans-serif}
+.thanks{display:none;font-size:18px;color:var(--plum);font-weight:600;margin-top:20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<section id="book" class="cta">
+  <div class="wrap reveal">
+    <h2>Ready to feel more like <em>you</em>?</h2>
+    <p>Start your journey today with a free, no-pressure discovery call.</p>
+    <form id="form"><label class="sr" for="email">Email address</label><input id="email" type="email" required placeholder="Your email address"><button class="btn" type="submit">Book my free call</button></form>
+    <div class="thanks" id="thanks" role="status">Thanks! This demo doesn't send emails yet. On the live site, Regina would get your request here.</div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--dark);color:#C3CEE3;padding:64px 0 36px}
+.fg{display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between}
+.fg b{font-family:Fraunces,Georgia,serif;font-size:26px;color:#fff;font-weight:500}
+.cols{display:flex;flex-wrap:wrap;gap:56px;line-height:2}
+.cols strong{color:#fff;display:block}
+footer a{color:#C3CEE3;display:block}
+.base{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;border-top:1px solid #24345A;margin-top:44px;padding-top:22px;font-size:14px}
+.base a{display:inline}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><b>Regina Neal</b><p style="margin:8px 0 0">Celebrate your YOU-niqueness every day.</p></div>
+      <div class="cols">
+        <div><strong>Work with me</strong><a href="#coaching">Coaching &amp; Workshops</a><a href="#colour">Colour Readings</a><a href="#about">Books</a></div>
+        <div><strong>More</strong><a href="#about">Aloette Cosmetics</a><a href="#about">Try This Hair</a><a href="#about">Puretrim</a></div>
+        <div><strong>Follow</strong><a href="https://facebook.com/YOUniquelyBestofYou">Facebook</a><a href="https://twitter.com/ReginaNeal">X / Twitter</a></div>
+      </div>
+    </div>
+    <div class="base"><span>© 2026 Regina Neal. All rights reserved.</span><span><a href="#top">Terms</a> · <a href="#top">Privacy</a></span></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const areas=[['Confidence','#F2C46B','Quiet the inner critic and trust your own voice again.'],['Courage','#E2708F','Take the next step, even when it feels uncomfortable.'],['Image','#9C8CF0','Show up looking and feeling like the best version of you.'],['Relationships','#5CC2B8','Communicate clearly and build connections that lift you up.'],['Finances','#9BCB6E','Shift your mindset around money and make calmer decisions.'],['Hope','#6FB1E0','Reconnect with what is possible and what lights you up.']];
+$('areas').innerHTML=areas.map(([t,c,d])=>`<div class="area"><div class="dot" style="background:${c}"></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const offers=[
+ {tag:'Most personal',t:'1:1 Coaching',d:'Private sessions focused entirely on you: your goals, your obstacles and a plan you can actually follow.',li:['Online or in person','Personal strategies and shortcuts','Support between sessions'],p:'Pricing on request',b:'Book a discovery call',h:'#book'},
+ {tag:'For groups and teams',t:'Workshops',d:'Energising sessions for groups, teams and events that leave everyone with tools to use right away.',li:['Online or in person','Confidence, colour and wellbeing themes','Tailored to your group'],p:'Custom quote',b:'Enquire about a workshop',h:'#book',hl:1},
+ {tag:'Insight and reflection',t:'Colour Readings',d:'Explore what your colours reveal through Colour Mirrors, angel and card readings, oils and essences.',li:['Star Reading and Colour Reading online','Angel Reading and Card Meditations','Oils and Essences Messages'],p:'Pricing on request',b:'Explore readings',h:'#colour'}];
+$('offers').innerHTML=offers.map(o=>`<div class="offer reveal${o.hl?' hl':''}"><small>${o.tag}</small><h3>${o.t}</h3><p>${o.d}</p><ul>${o.li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="price">${o.p}</div><a class="btn" href="${o.h}">${o.b}</a></div>`).join('');
+
+const bottles=[
+ ['Rose & Gold','#C2457E','#F2C46B','You are ready to be kinder to yourself. Let your warmth shine outward and notice how the world warms back.'],
+ ['Violet & Blue','#5B4BB7','#3C8DBC','Your intuition is speaking. Slow down, listen inward and trust the quiet knowing you already have.'],
+ ['Turquoise & Green','#2BA39A','#7DB85A','A fresh start is calling. Give yourself room to grow and speak your truth with an open heart.'],
+ ['Coral & Yellow','#E8734F','#F2D04B','Joy and confidence are close at hand. Say yes to something that makes you feel bright and alive.'],
+ ['Deep Blue & Magenta','#24407A','#B0367A','You are stronger than you think. Lead with calm courage and care for yourself along the way.'],
+ ['Olive & Gold','#7C7A2E','#D9A93A','Your wisdom has been earned. Step into your own power and celebrate how far you have come.']];
+$('bottles').innerHTML=bottles.map((b,i)=>`<button class="pick" data-i="${i}" aria-pressed="false" aria-label="${b[0]}"><span class="bt" style="--a:${b[1]};--b:${b[2]}"><i></i><s></s></span></button>`).join('');
+const pick=i=>{
+  const [n,a,c,m]=bottles[i];
+  document.querySelectorAll('.pick').forEach(p=>p.setAttribute('aria-pressed',p.dataset.i==i));
+  $('sw').style.background=`linear-gradient(90deg,${a} 50%,${c} 50%)`;
+  $('out').innerHTML=`<div class="fade"><h3>${n}</h3><p>${m}</p></div>`;
+};
+$('bottles').addEventListener('click',e=>{const b=e.target.closest('.pick');if(b)pick(+b.dataset.i)});
+pick(0);
+
+const shop=[['Colour Mirrors Bottles','Shop bottles →','<div style="display:flex;gap:8px"><span class="bt" style="--a:#C2457E;--b:#F2C46B"><i></i><s></s></span><span class="bt" style="--a:#2BA39A;--b:#5B4BB7"><i></i><s></s></span></div>'],
+ ['Colour Mirrors Essences','Shop essences →','<div style="display:flex;gap:8px"><span style="width:30px;height:46px;border-radius:8px 8px 14px 14px;background:#6FB1E0"></span><span style="width:30px;height:46px;border-radius:8px 8px 14px 14px;background:#9BCB6E"></span></div>'],
+ ['Kids Colour Pack','Shop for kids →','<div style="display:flex;gap:6px">'+['#E2708F','#F2C46B','#5CC2B8','#9C8CF0'].map(c=>`<span style="width:18px;height:18px;border-radius:50%;background:${c}"></span>`).join('')+'</div>'],
+ ['Design Your Own Bottle','Start designing →','<div style="width:24px;height:76px;border-radius:12px;border:2px dashed #fff"></div>',1]];
+$('shopg').innerHTML=shop.map(([t,l,art,dk])=>`<a class="item reveal${dk?' dk':''}" href="#shop"><div aria-hidden="true">${art}</div><h3>${t}</h3><span>${l}</span></a>`).join('');
+
+const menu=$('menu'),links=$('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
+
+const tq=$('tq'),step=()=>tq.firstElementChild.offsetWidth+24;
+$('prev').addEventListener('click',()=>tq.scrollBy({left:-step(),behavior:'smooth'}));
+$('next').addEventListener('click',()=>tq.scrollBy({left:step(),behavior:'smooth'}));
+tq.addEventListener('keydown',e=>{if(e.key==='ArrowRight')tq.scrollBy({left:step()});if(e.key==='ArrowLeft')tq.scrollBy({left:-step()})});
+
+$('form').addEventListener('submit',e=>{e.preventDefault();$('thanks').style.display='block';$('form').style.display='none'});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
